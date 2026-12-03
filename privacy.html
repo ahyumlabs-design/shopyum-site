@@ -239,7 +239,7 @@
                 <span>•</span>
                 <span><strong>App:</strong> Shop & Yum</span>
                 <span>•</span>
-                <span><strong>Last Updated:</strong> March 2025</span>
+                <span><strong>Last Updated:</strong> December 2026</span>
             </div>
         </div>
 
@@ -258,6 +258,7 @@
             <p>We categorize information collected into user-provided data and automatically collected data:</p>
 
             <h3>A. User-Provided Data</h3>
+            <p><strong>Google sign-in and household sharing:</strong> When you choose to sign in, Firebase Authentication processes your Google account name, email address and account identifier. Shop &amp; Yum stores a cloud profile with your display name and household membership. Cloud Firestore stores your household grocery items, quantities, prices, check-off states, edit timestamps and the identifier of the member who last edited an item. Household members can see the shared list and members’ display names. We do not receive your Google password. Sharing requires the household owner’s verified Pro entitlement.</p>
             <ul>
                 <li><strong>Meal Plans & Recipes:</strong> Meals, custom recipes, cooking schedules, and saved recipes you generate or input into the App.</li>
                 <li><strong>Grocery & Pantry Inventories:</strong> Food items, prices, quantities, and categories created in your shopping list or pantry manager.</li>
@@ -289,7 +290,8 @@
 
             <ul>
                 <li>
-                    <strong>Google Play Services:</strong> Core Android system functions and app stability.
+                    <strong>Firebase Authentication, Cloud Firestore, Cloud Functions and App Check:</strong> Provide account sign-in, live grocery sharing, offline caching, secure invitations, abuse protection and account deletion. Data is encrypted in transit. App Check uses Play Integrity to help verify app and device authenticity. Firebase is operated by Google.
+                    <br><strong>Google Play Services:</strong> Core Android system functions and app stability.
                     <br><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>
                 </li>
                 <li>
@@ -311,7 +313,7 @@
 
         <div class="section">
             <h2>6. Data Storage & Security</h2>
-            <p>Your meal plans, grocery lists, and pantry contents are stored locally on your device's internal app storage. We implement standard industry security practices to protect any transmitted data against unauthorized access, loss, or alteration. However, please be aware that no electronic transmission over the internet or storage method is 100% secure.</p>
+            <p>Signed-in grocery lists and household membership are stored in Firebase and cached on your Android device for offline use. Pending grocery edits synchronize when you reconnect. Security rules restrict list access to authorized members; invitations are single-use and expire after 48 hours. Meal planning, recipes and pantry features remain local to your phone; they are not included in household grocery synchronization. We implement standard industry security practices to protect any transmitted data against unauthorized access, loss, or alteration. However, please be aware that no electronic transmission over the internet or storage method is 100% secure.</p>
         </div>
 
         <div class="section">
@@ -321,7 +323,7 @@
 
         <div class="section">
             <h2>8. Data Retention & Deletion Rights</h2>
-            <p>Since your cooking and grocery data is primarily stored on your device, uninstalling the App will permanently remove all locally cached user data. If you have questions regarding data deletion requests or account data, contact us at our support email below.</p>
+            <p>Cloud account data is retained while your account is active. You can delete your account in <strong>You → Household grocery sharing → Delete account and cloud data</strong>, or use our <a href="delete-account.html">account deletion request page</a> without the app. Deletion removes your sign-in account, cloud profile, membership, invitations, entitlement record and personal household grocery lists. Shared lists remain for other members, ownership passes to another member, and your edit attribution is anonymized. Cached data on an offline device may remain until it reconnects or app storage is cleared. Signing out or uninstalling alone does not delete cloud data. Deletion does not delete your Google account or cancel a Play subscription; cancel subscriptions separately in Google Play.</p>
         </div>
 
         <div class="section">
