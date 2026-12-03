@@ -31,7 +31,7 @@ Shop & Yum helps individuals and families plan delicious weekly dinners without 
 * **Interactive Cook Mode**: Full-screen hands-free recipe guide with step-by-step interactive countdown timers, voice cues, and complete macro nutrition breakdown.
 * **Smart Grocery List**: Aisle-sorted ingredient aggregation with automatic pantry checkoff so you never buy duplicates.
 * **AI Recipe Generator & Web Importer**: Create tailored dishes from leftover ingredients or paste any web recipe URL to parse ingredients straight into your list.
-* **Household Sharing**: Sync meal plans and grocery lists live across household members using a simple Share Code (e.g., `YUM-8924`).
+* **Household Sharing**: A verified Pro owner invites household members to one live grocery list with a single-use, 12-character code. Invited members do not need a second subscription.
 
 ---
 
@@ -64,9 +64,11 @@ Shop & Yum helps individuals and families plan delicious weekly dinners without 
 * **Dietary Tagging**: Filter generated recipes by Keto, Vegan, Gluten-Free, High-Protein, or Low-Carb rules.
 
 ### Step 6: Household Sharing & Sync
-* **Share Code Setup**: Locate your unique 8-character Share Code (e.g., `YUM-8924`) under **You -> Household Sharing**.
-* **Joining a Household**: Enter your partner's or roommate's Share Code in the "Partner Share Code" field and tap **Join**.
-* **Real-Time Local-First Sync**: Any change to meal plans, custom recipes, or grocery list checkoffs instantly syncs across all linked devices.
+* **Sign in**: Open **You → Household grocery sharing** and sign in with Google. A personal cloud household is created for your account.
+* **Invite (Pro owner)**: Tap **Create invite (Pro)** and then **Share invite**. The code has 12 characters, is single use, and expires in 48 hours. Creating another invite revokes the previous code.
+* **Join**: Sign in on the second phone, enter the code and tap **Join household**. Both phones use the same grocery list. Your existing personal cloud list stays separate and returns when you leave.
+* **Offline edits**: Grocery check-offs and quantity edits are cached and sync when connected. Other local planning, recipe and pantry data is not shared.
+* **Leave or delete**: Use the controls in the sharing card. Leaving stops remote access; deleting removes your account and personal cloud data. A shared list remains for other members and ownership transfers if needed. See [account deletion](delete-account.html).
 
 ---
 
@@ -79,7 +81,7 @@ Shop & Yum helps individuals and families plan delicious weekly dinners without 
 | Store Selection | Default Store | **All Stores (Aldi, Trader Joe's, Walmart, etc.)** |
 | Dietary Preferences | Basic | **All Filters (Keto, Vegan, Gluten-Free, etc.)** |
 | Grocery Aisle Sorting | Standard | **Smart Aisle Categorization** |
-| Household Live Sync | Limited | **Full Multi-Device Sync (Code YUM-8924)** |
+| Household Grocery Sharing | Join a Pro household | **Create and invite household members** |
 | AI Recipe Generation | 3 / month | **Unlimited AI Recipes & Web Import** |
 
 ---
@@ -90,10 +92,11 @@ Shop & Yum helps individuals and families plan delicious weekly dinners without 
 A: Go to the **You** tab and tap **"⚙️ Re-run Onboarding Setup"** at the top of the screen.
 
 **Q: Can I use Shop & Yum offline?**  
-A: Yes! Shop & Yum uses a local-first database architecture. All meal plans, recipes, and grocery lists work completely offline and sync automatically when internet connection is restored.
+A: Your previously loaded signed-in grocery list is cached for offline edits and synchronizes when you reconnect. Account setup, joining, invitations and deletion require an internet connection. Meal planning, recipes and pantry remain local to your phone.
 
-**Q: How does Household Share Code YUM-8924 work?**  
-A: Share Code YUM-8924 is a unique household identifier. When partner devices enter this code, both devices read and write to the same shared local-first cloud database.
+**Q: How do household invite codes work?**
+
+A: A Pro owner creates a random, single-use, 12-character code. A signed-in member redeems it before it expires in 48 hours. Both then edit one grocery list; meal plans, recipes and pantry are not shared.
 
 **Q: How do I submit feedback or feature requests?**  
 A: Tap **"💬 Submit Feedback"** in the You tab, or email us directly at `ahyum.labs@gmail.com`.
